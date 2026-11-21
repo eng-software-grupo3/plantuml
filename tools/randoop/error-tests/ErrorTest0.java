@@ -21,138 +21,103 @@ public class ErrorTest0 {
     }
 
     @Test
-    public void test01() throws Throwable {
+    public void test1() throws Throwable {
         if (debug)
-            System.out.format("%n%s%n", "ErrorTest0.test01");
-        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler0 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
-        defaultHandler0.startNumber();
-        net.sourceforge.plantuml.json.JsonObject jsonObject2 = new net.sourceforge.plantuml.json.JsonObject();
-        defaultHandler0.startObjectValue(jsonObject2, "IA==\n");
-        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler5 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
-        defaultHandler5.startNumber();
-        net.sourceforge.plantuml.json.JsonObject jsonObject7 = new net.sourceforge.plantuml.json.JsonObject();
-        defaultHandler5.startObjectValue(jsonObject7, "IA==\n");
-        net.sourceforge.plantuml.json.JsonObject jsonObject10 = net.sourceforge.plantuml.json.JsonObject.unmodifiableObject(jsonObject7);
-        // during test generation this statement threw an exception of type java.lang.NullPointerException in error
-        defaultHandler0.endObjectValue(jsonObject10, "");
-    }
-
-    @Test
-    public void test02() throws Throwable {
-        if (debug)
-            System.out.format("%n%s%n", "ErrorTest0.test02");
-        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler0 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
-        defaultHandler0.startNumber();
-        net.sourceforge.plantuml.json.JsonObject jsonObject2 = new net.sourceforge.plantuml.json.JsonObject();
-        defaultHandler0.startObjectValue(jsonObject2, "IA==\n");
-        net.sourceforge.plantuml.json.JsonObject jsonObject5 = net.sourceforge.plantuml.json.JsonObject.unmodifiableObject(jsonObject2);
-        net.sourceforge.plantuml.json.JsonObject jsonObject6 = new net.sourceforge.plantuml.json.JsonObject(jsonObject5);
-        net.sourceforge.plantuml.json.JsonObject jsonObject9 = jsonObject6.add("", (int) (short) 100);
-        java.util.List<java.lang.String> strList10 = jsonObject9.names();
-        // during test generation this statement threw an exception of type java.lang.NullPointerException in error
-        int int11 = jsonObject9.asInt();
-    }
-
-    @Test
-    public void test03() throws Throwable {
-        if (debug)
-            System.out.format("%n%s%n", "ErrorTest0.test03");
-        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler0 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
-        net.sourceforge.plantuml.json.JsonParser jsonParser1 = new net.sourceforge.plantuml.json.JsonParser((net.sourceforge.plantuml.json.JsonHandler<net.sourceforge.plantuml.json.JsonArray, net.sourceforge.plantuml.json.JsonObject>) defaultHandler0);
-        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler2 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
-        defaultHandler2.startNumber();
-        net.sourceforge.plantuml.json.JsonObject jsonObject4 = new net.sourceforge.plantuml.json.JsonObject();
-        defaultHandler2.startObjectValue(jsonObject4, "IA==\n");
-        net.sourceforge.plantuml.json.JsonObject jsonObject7 = net.sourceforge.plantuml.json.JsonObject.unmodifiableObject(jsonObject4);
-        net.sourceforge.plantuml.json.JsonObject jsonObject8 = new net.sourceforge.plantuml.json.JsonObject(jsonObject7);
-        long long11 = jsonObject8.getLong("", 100L);
-        // during test generation this statement threw an exception of type java.lang.NullPointerException in error
-        defaultHandler0.endObjectValue(jsonObject8, "");
-    }
-
-    @Test
-    public void test04() throws Throwable {
-        if (debug)
-            System.out.format("%n%s%n", "ErrorTest0.test04");
-        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler0 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
-        net.sourceforge.plantuml.json.JsonArray jsonArray1 = new net.sourceforge.plantuml.json.JsonArray();
-        net.sourceforge.plantuml.json.JsonObject jsonObject2 = net.sourceforge.plantuml.json.Json.object();
-        net.sourceforge.plantuml.json.JsonArray jsonArray3 = jsonArray1.add((net.sourceforge.plantuml.json.JsonValue) jsonObject2);
-        net.sourceforge.plantuml.json.JsonArray jsonArray4 = jsonArray3.asArray();
-        net.sourceforge.plantuml.json.JsonArray jsonArray5 = jsonArray3.asArray();
-        // during test generation this statement threw an exception of type java.lang.NullPointerException in error
-        defaultHandler0.endArrayValue(jsonArray3);
-    }
-
-    @Test
-    public void test05() throws Throwable {
-        if (debug)
-            System.out.format("%n%s%n", "ErrorTest0.test05");
-        net.sourceforge.plantuml.json.JsonArray jsonArray0 = new net.sourceforge.plantuml.json.JsonArray();
-        net.sourceforge.plantuml.json.JsonObject jsonObject1 = net.sourceforge.plantuml.json.Json.object();
-        net.sourceforge.plantuml.json.JsonArray jsonArray2 = jsonArray0.add((net.sourceforge.plantuml.json.JsonValue) jsonObject1);
-        net.sourceforge.plantuml.json.JsonArray jsonArray3 = jsonArray2.asArray();
-        // during test generation this statement threw an exception of type java.lang.NullPointerException in error
-        long long4 = jsonArray2.asLong();
-    }
-
-    @Test
-    public void test06() throws Throwable {
-        if (debug)
-            System.out.format("%n%s%n", "ErrorTest0.test06");
-        double[] doubleArray5 = new double[] { 1.0d, (short) 1, 10.0f, (byte) 0, 1 };
-        net.sourceforge.plantuml.json.JsonArray jsonArray6 = net.sourceforge.plantuml.json.Json.array(doubleArray5);
-        // during test generation this statement threw an exception of type java.lang.NullPointerException in error
-        net.sourceforge.plantuml.json.JsonObject jsonObject7 = jsonArray6.asObject();
-    }
-
-    @Test
-    public void test07() throws Throwable {
-        if (debug)
-            System.out.format("%n%s%n", "ErrorTest0.test07");
-        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler0 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
-        defaultHandler0.startNumber();
-        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler2 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
-        defaultHandler2.startNumber();
-        net.sourceforge.plantuml.json.JsonObject jsonObject4 = new net.sourceforge.plantuml.json.JsonObject();
-        defaultHandler2.startObjectValue(jsonObject4, "IA==\n");
-        net.sourceforge.plantuml.json.JsonObject jsonObject7 = net.sourceforge.plantuml.json.JsonObject.unmodifiableObject(jsonObject4);
-        net.sourceforge.plantuml.json.JsonObject jsonObject8 = new net.sourceforge.plantuml.json.JsonObject(jsonObject7);
-        net.sourceforge.plantuml.json.JsonObject jsonObject11 = jsonObject8.add("", (int) (short) 100);
-        // during test generation this statement threw an exception of type java.lang.NullPointerException in error
-        defaultHandler0.endObjectValue(jsonObject8, "IA==\n");
-    }
-
-    @Test
-    public void test08() throws Throwable {
-        if (debug)
-            System.out.format("%n%s%n", "ErrorTest0.test08");
+            System.out.format("%n%s%n", "ErrorTest0.test1");
         net.sourceforge.plantuml.tim.FunctionsSet functionsSet0 = new net.sourceforge.plantuml.tim.FunctionsSet();
-        net.sourceforge.plantuml.tim.TFunctionImpl tFunctionImpl1 = functionsSet0.pendingFunction();
         // during test generation this statement threw an exception of type java.lang.NullPointerException in error
         functionsSet0.executeEndfunction();
     }
 
     @Test
-    public void test09() throws Throwable {
+    public void test2() throws Throwable {
         if (debug)
-            System.out.format("%n%s%n", "ErrorTest0.test09");
-        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler0 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
-        defaultHandler0.startNumber();
-        net.sourceforge.plantuml.json.JsonObject jsonObject2 = net.sourceforge.plantuml.json.Json.object();
+            System.out.format("%n%s%n", "ErrorTest0.test2");
+        net.sourceforge.plantuml.tim.expression.TokenType tokenType1 = net.sourceforge.plantuml.tim.expression.TokenType.OPERATOR;
+        net.sourceforge.plantuml.json.JsonValue jsonValue3 = net.sourceforge.plantuml.json.JsonValue.valueOf((float) 0L);
+        net.sourceforge.plantuml.json.JsonValue jsonValue4 = jsonValue3.cloneMe();
+        net.sourceforge.plantuml.utils.Log.println((java.lang.Object) jsonValue3);
+        boolean boolean6 = jsonValue3.isBoolean();
+        java.lang.String str7 = jsonValue3.toString();
+        net.sourceforge.plantuml.tim.expression.TValue tValue8 = net.sourceforge.plantuml.tim.expression.TValue.fromJson(jsonValue3);
+        net.sourceforge.plantuml.tim.expression.Token token9 = new net.sourceforge.plantuml.tim.expression.Token("[]", tokenType1, jsonValue3);
         // during test generation this statement threw an exception of type java.lang.NullPointerException in error
-        defaultHandler0.endObjectValue(jsonObject2, "~[-1, 100, 32]");
+        int int10 = token9.getPrecedence();
     }
 
     @Test
-    public void test10() throws Throwable {
+    public void test3() throws Throwable {
         if (debug)
-            System.out.format("%n%s%n", "ErrorTest0.test10");
-        net.sourceforge.plantuml.utils.LineLocation lineLocation2 = null;
-        net.sourceforge.plantuml.utils.LineLocationImpl lineLocationImpl3 = new net.sourceforge.plantuml.utils.LineLocationImpl("[-1, 100, 32]", lineLocation2);
-        net.sourceforge.plantuml.utils.LineLocationImpl lineLocationImpl4 = new net.sourceforge.plantuml.utils.LineLocationImpl("006401ff01", (net.sourceforge.plantuml.utils.LineLocation) lineLocationImpl3);
-        java.lang.String str5 = lineLocationImpl4.toString();
-        org.junit.Assert.assertTrue("Contract failed: compareTo-equals on lineLocationImpl3 and lineLocationImpl4", (lineLocationImpl3.compareTo(lineLocationImpl4) == 0) == lineLocationImpl3.equals(lineLocationImpl4));
+            System.out.format("%n%s%n", "ErrorTest0.test3");
+        net.sourceforge.plantuml.utils.LineLocation lineLocation1 = null;
+        net.sourceforge.plantuml.utils.LineLocationImpl lineLocationImpl2 = new net.sourceforge.plantuml.utils.LineLocationImpl("64ff", lineLocation1);
+        net.sourceforge.plantuml.utils.LineLocationImpl lineLocationImpl3 = lineLocationImpl2.oneLineRead();
+        net.sourceforge.plantuml.utils.LineLocation lineLocation5 = null;
+        net.sourceforge.plantuml.utils.LineLocationImpl lineLocationImpl6 = new net.sourceforge.plantuml.utils.LineLocationImpl("64ff", lineLocation5);
+        net.sourceforge.plantuml.utils.LineLocationImpl lineLocationImpl7 = lineLocationImpl6.oneLineRead();
+        int int8 = lineLocationImpl2.compareTo((net.sourceforge.plantuml.utils.LineLocation) lineLocationImpl7);
+        org.junit.Assert.assertTrue("Contract failed: compareTo-equals on lineLocationImpl2 and lineLocationImpl6", (lineLocationImpl2.compareTo(lineLocationImpl6) == 0) == lineLocationImpl2.equals(lineLocationImpl6));
+    }
+
+    @Test
+    public void test4() throws Throwable {
+        if (debug)
+            System.out.format("%n%s%n", "ErrorTest0.test4");
+        java.lang.String[] strArray0 = new java.lang.String[] {};
+        net.sourceforge.plantuml.utils.BlocLines blocLines1 = net.sourceforge.plantuml.utils.BlocLines.fromArray(strArray0);
+        // during test generation this statement threw an exception of type java.lang.NullPointerException in error
+        net.sourceforge.plantuml.utils.BlocLines blocLines3 = blocLines1.removeFewChars(0);
+    }
+
+    @Test
+    public void test5() throws Throwable {
+        if (debug)
+            System.out.format("%n%s%n", "ErrorTest0.test5");
+        net.sourceforge.plantuml.utils.LineLocation lineLocation1 = null;
+        net.sourceforge.plantuml.utils.LineLocationImpl lineLocationImpl2 = new net.sourceforge.plantuml.utils.LineLocationImpl("64ff", lineLocation1);
+        java.lang.String str3 = lineLocationImpl2.toString();
+        int int4 = lineLocationImpl2.getPosition();
+        net.sourceforge.plantuml.utils.LineLocation lineLocation6 = null;
+        net.sourceforge.plantuml.utils.LineLocationImpl lineLocationImpl7 = new net.sourceforge.plantuml.utils.LineLocationImpl("64ff", lineLocation6);
+        net.sourceforge.plantuml.utils.LineLocationImpl lineLocationImpl8 = lineLocationImpl7.oneLineRead();
+        java.lang.String str9 = lineLocationImpl8.toString();
+        int int10 = lineLocationImpl2.compareTo((net.sourceforge.plantuml.utils.LineLocation) lineLocationImpl8);
+        org.junit.Assert.assertTrue("Contract failed: compareTo-equals on lineLocationImpl2 and lineLocationImpl7", (lineLocationImpl2.compareTo(lineLocationImpl7) == 0) == lineLocationImpl2.equals(lineLocationImpl7));
+    }
+
+    @Test
+    public void test6() throws Throwable {
+        if (debug)
+            System.out.format("%n%s%n", "ErrorTest0.test6");
+        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler0 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
+        net.sourceforge.plantuml.json.JsonObject jsonObject1 = new net.sourceforge.plantuml.json.JsonObject();
+        net.sourceforge.plantuml.json.JsonObject jsonObject4 = jsonObject1.add("((?:[^\\w~]|\\<[^<>]*\\>)*)[@\\\\]start", false);
+        boolean boolean5 = jsonObject4.isEmpty();
+        defaultHandler0.startObjectName(jsonObject4);
+        net.sourceforge.plantuml.json.Json.DefaultHandler defaultHandler7 = new net.sourceforge.plantuml.json.Json.DefaultHandler();
+        net.sourceforge.plantuml.json.JsonObject jsonObject8 = new net.sourceforge.plantuml.json.JsonObject();
+        net.sourceforge.plantuml.json.JsonValue jsonValue10 = net.sourceforge.plantuml.json.JsonValue.TRUE;
+        net.sourceforge.plantuml.json.JsonObject jsonObject11 = jsonObject8.add("CLOSE_PAREN_MATH{}", jsonValue10);
+        net.sourceforge.plantuml.json.JsonObject jsonObject13 = new net.sourceforge.plantuml.json.JsonObject();
+        net.sourceforge.plantuml.json.JsonValue jsonValue15 = net.sourceforge.plantuml.json.JsonValue.TRUE;
+        net.sourceforge.plantuml.json.JsonObject jsonObject16 = jsonObject13.add("CLOSE_PAREN_MATH{}", jsonValue15);
+        net.sourceforge.plantuml.json.JsonObject jsonObject17 = jsonObject16.asObject();
+        boolean boolean20 = jsonObject16.getBoolean("Empty description", false);
+        net.sourceforge.plantuml.json.JsonObject jsonObject21 = jsonObject8.set("PFy0", (net.sourceforge.plantuml.json.JsonValue) jsonObject16);
+        net.sourceforge.plantuml.json.JsonObject jsonObject24 = jsonObject16.add("Bx-7pQuBXxlcWtmpE7zWbHsX-OH73XzM9WgLOWczecdH0xJFdtn9R3zktVyGnyJ3x1ulj6BqtYrq6lpVxujGnW", (long) 97);
+        net.sourceforge.plantuml.json.JsonObject jsonObject25 = new net.sourceforge.plantuml.json.JsonObject();
+        net.sourceforge.plantuml.json.JsonValue jsonValue27 = net.sourceforge.plantuml.json.JsonValue.TRUE;
+        net.sourceforge.plantuml.json.JsonObject jsonObject28 = jsonObject25.add("CLOSE_PAREN_MATH{}", jsonValue27);
+        net.sourceforge.plantuml.json.JsonObject jsonObject29 = jsonObject24.deepMerge(jsonObject25);
+        net.sourceforge.plantuml.json.JsonObject jsonObject32 = jsonObject29.add("[]", "ZP8A");
+        defaultHandler7.startObjectName(jsonObject29);
+        defaultHandler0.startObjectValue(jsonObject29, "XzJRQQ==");
+        int[] intArray42 = new int[] { 94, 94, (short) 100, 1, (-1), (short) 0 };
+        net.sourceforge.plantuml.json.JsonArray jsonArray43 = net.sourceforge.plantuml.json.Json.array(intArray42);
+        net.sourceforge.plantuml.json.JsonArray jsonArray46 = jsonArray43.set(1, (double) (short) 100);
+        net.sourceforge.plantuml.json.JsonArray jsonArray48 = jsonArray43.add("\u9eff/10 []");
+        // during test generation this statement threw an exception of type java.lang.NullPointerException in error
+        defaultHandler0.endArrayValue(jsonArray43);
     }
 }
 

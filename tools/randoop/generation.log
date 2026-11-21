@@ -20,261 +20,246 @@ Cannot instantiate non-accessible class net.sourceforge.plantuml.real.RealMin sp
 Cannot instantiate non-accessible class net.sourceforge.plantuml.real.RealMoveable specified via --testclass or --classlist.
 
 Will try to generate tests for 256 out of 273 classes.
-PUBLIC MEMBERS=1447
+PUBLIC MEMBERS=1443
 Explorer = ForwardGenerator(steps: 0, null steps: 0, num_sequences_generated: 0;
     allSequences: 0, regresson seqs: 0, error seqs: 0=0=0, invalid seqs: 0, subsumed_sequences: 0, num_failed_output_test: 0;
     sideEffectFreeMethods: 1113, runtimePrimitivesSeen: 38)
 
-Progress update: steps=1, test inputs generated=0, failing inputs=0      (2026-11-08T01:56:14.261329847Z     56,4M used)
-java.io.IOException: Brotli stream decoding failed
-	at net.sourceforge.plantuml.brotli.BrotliInputStream.read(BrotliInputStream.java:152)
-	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
-	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
-	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
-	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:95)
-	at net.sourceforge.plantuml.FileUtils.copyInternal(FileUtils.java:84)
-	at net.sourceforge.plantuml.FileUtils.copyToStream(FileUtils.java:178)
-	at net.sourceforge.plantuml.code.CompressionBrotli.decompress(CompressionBrotli.java:56)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at randoop.util.MethodReflectionCode.runReflectionCodeRaw(MethodReflectionCode.java:55)
-	at randoop.util.ReflectionCode.runReflectionCode(ReflectionCode.java:64)
-	at randoop.util.ReflectionExecutor.executeReflectionCodeUnThreaded(ReflectionExecutor.java:205)
-	at randoop.util.ReflectionExecutor.executeReflectionCode(ReflectionExecutor.java:136)
-	at randoop.operation.MethodCall.execute(MethodCall.java:186)
-	at randoop.operation.TypedOperation.execute(TypedOperation.java:406)
-	at randoop.sequence.Statement.execute(Statement.java:164)
-	at randoop.sequence.ExecutableSequence.executeStatement(ExecutableSequence.java:419)
-	at randoop.sequence.ExecutableSequence.execute(ExecutableSequence.java:311)
-	at randoop.sequence.ExecutableSequence.execute(ExecutableSequence.java:240)
-	at randoop.generation.ForwardGenerator.step(ForwardGenerator.java:236)
-	at randoop.generation.AbstractGenerator.createAndClassifySequences(AbstractGenerator.java:299)
-	at randoop.main.GenTests.handle(GenTests.java:570)
-	at randoop.main.Main.nonStaticMain(Main.java:69)
-	at randoop.main.Main.main(Main.java:31)
-Caused by: net.sourceforge.plantuml.brotli.BrotliRuntimeException: Unused space
-	at net.sourceforge.plantuml.brotli.Decode.readHuffmanCodeLengths(Decode.java:329)
-	at net.sourceforge.plantuml.brotli.Decode.readHuffmanCode(Decode.java:408)
-	at net.sourceforge.plantuml.brotli.Decode.decodeHuffmanTreeGroup(Decode.java:683)
-	at net.sourceforge.plantuml.brotli.Decode.readMetablockHuffmanCodesAndContextMaps(Decode.java:617)
-	at net.sourceforge.plantuml.brotli.Decode.decompress(Decode.java:716)
-	at net.sourceforge.plantuml.brotli.BrotliInputStream.read(BrotliInputStream.java:146)
-	... 24 more
-java.io.IOException: Brotli stream decoding failed
-	at net.sourceforge.plantuml.brotli.BrotliInputStream.read(BrotliInputStream.java:152)
-	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
-	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
-	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
-	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:95)
-	at net.sourceforge.plantuml.FileUtils.copyInternal(FileUtils.java:84)
-	at net.sourceforge.plantuml.FileUtils.copyToStream(FileUtils.java:178)
-	at net.sourceforge.plantuml.code.CompressionBrotli.decompress(CompressionBrotli.java:56)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at randoop.util.MethodReflectionCode.runReflectionCodeRaw(MethodReflectionCode.java:55)
-	at randoop.util.ReflectionCode.runReflectionCode(ReflectionCode.java:64)
-	at randoop.util.ReflectionExecutor.executeReflectionCodeUnThreaded(ReflectionExecutor.java:205)
-	at randoop.util.ReflectionExecutor.executeReflectionCode(ReflectionExecutor.java:136)
-	at randoop.operation.MethodCall.execute(MethodCall.java:186)
-	at randoop.operation.TypedOperation.execute(TypedOperation.java:406)
-	at randoop.sequence.Statement.execute(Statement.java:164)
-	at randoop.sequence.ExecutableSequence.executeStatement(ExecutableSequence.java:419)
-	at randoop.sequence.ExecutableSequence.execute(ExecutableSequence.java:311)
-	at randoop.sequence.ExecutableSequence.execute(ExecutableSequence.java:240)
-	at randoop.generation.ForwardGenerator.step(ForwardGenerator.java:236)
-	at randoop.generation.AbstractGenerator.createAndClassifySequences(AbstractGenerator.java:299)
-	at randoop.main.GenTests.handle(GenTests.java:570)
-	at randoop.main.Main.nonStaticMain(Main.java:69)
-	at randoop.main.Main.main(Main.java:31)
-Caused by: net.sourceforge.plantuml.brotli.BrotliRuntimeException: Unused space
-	at net.sourceforge.plantuml.brotli.Decode.readHuffmanCodeLengths(Decode.java:329)
-	at net.sourceforge.plantuml.brotli.Decode.readHuffmanCode(Decode.java:408)
-	at net.sourceforge.plantuml.brotli.Decode.decodeHuffmanTreeGroup(Decode.java:683)
-	at net.sourceforge.plantuml.brotli.Decode.readMetablockHuffmanCodesAndContextMaps(Decode.java:617)
-	at net.sourceforge.plantuml.brotli.Decode.decompress(Decode.java:716)
-	at net.sourceforge.plantuml.brotli.BrotliInputStream.read(BrotliInputStream.java:146)
-	... 24 more
+Progress update: steps=1, test inputs generated=0, failing inputs=0      (2026-11-21T19:40:33.829420099Z     81,2M used)
+Progress update: steps=1000, test inputs generated=457, failing inputs=0      (2026-11-21T19:40:45.577635622Z     68,5M used)(creation point not captured; rerun with -DPLANTUML_REAL_DEBUG=true to capture it)
+
 (creation point not captured; rerun with -DPLANTUML_REAL_DEBUG=true to capture it)
 
-Progress update: steps=1000, test inputs generated=533, failing inputs=6      (2026-11-08T01:56:24.733355718Z     81,3M used)java.io.IOException: Brotli stream decoding failed
-	at net.sourceforge.plantuml.brotli.BrotliInputStream.read(BrotliInputStream.java:152)
-	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
-	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
-	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
-	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:95)
-	at net.sourceforge.plantuml.FileUtils.copyInternal(FileUtils.java:84)
-	at net.sourceforge.plantuml.FileUtils.copyToStream(FileUtils.java:178)
-	at net.sourceforge.plantuml.code.CompressionBrotli.decompress(CompressionBrotli.java:56)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at randoop.util.MethodReflectionCode.runReflectionCodeRaw(MethodReflectionCode.java:55)
-	at randoop.util.ReflectionCode.runReflectionCode(ReflectionCode.java:64)
-	at randoop.util.ReflectionExecutor.executeReflectionCodeUnThreaded(ReflectionExecutor.java:205)
-	at randoop.util.ReflectionExecutor.executeReflectionCode(ReflectionExecutor.java:136)
-	at randoop.operation.MethodCall.execute(MethodCall.java:186)
-	at randoop.operation.TypedOperation.execute(TypedOperation.java:406)
-	at randoop.sequence.Statement.execute(Statement.java:164)
-	at randoop.sequence.ExecutableSequence.executeStatement(ExecutableSequence.java:419)
-	at randoop.sequence.ExecutableSequence.execute(ExecutableSequence.java:311)
-	at randoop.sequence.ExecutableSequence.execute(ExecutableSequence.java:240)
-	at randoop.generation.ForwardGenerator.step(ForwardGenerator.java:236)
-	at randoop.generation.AbstractGenerator.createAndClassifySequences(AbstractGenerator.java:299)
-	at randoop.main.GenTests.handle(GenTests.java:570)
-	at randoop.main.Main.nonStaticMain(Main.java:69)
-	at randoop.main.Main.main(Main.java:31)
-Caused by: net.sourceforge.plantuml.brotli.BrotliRuntimeException: Corrupted padding bits
-	at net.sourceforge.plantuml.brotli.BitReader.jumpToByteBoundary(BitReader.java:188)
-	at net.sourceforge.plantuml.brotli.Decode.decompress(Decode.java:967)
-	at net.sourceforge.plantuml.brotli.BrotliInputStream.read(BrotliInputStream.java:146)
-	... 24 more
-java.io.IOException: Brotli stream decoding failed
-	at net.sourceforge.plantuml.brotli.BrotliInputStream.read(BrotliInputStream.java:152)
-	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
-	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
-	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
-	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:95)
-	at net.sourceforge.plantuml.FileUtils.copyInternal(FileUtils.java:84)
-	at net.sourceforge.plantuml.FileUtils.copyToStream(FileUtils.java:178)
-	at net.sourceforge.plantuml.code.CompressionBrotli.decompress(CompressionBrotli.java:56)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at randoop.util.MethodReflectionCode.runReflectionCodeRaw(MethodReflectionCode.java:55)
-	at randoop.util.ReflectionCode.runReflectionCode(ReflectionCode.java:64)
-	at randoop.util.ReflectionExecutor.executeReflectionCodeUnThreaded(ReflectionExecutor.java:205)
-	at randoop.util.ReflectionExecutor.executeReflectionCode(ReflectionExecutor.java:136)
-	at randoop.operation.MethodCall.execute(MethodCall.java:186)
-	at randoop.operation.TypedOperation.execute(TypedOperation.java:406)
-	at randoop.sequence.Statement.execute(Statement.java:164)
-	at randoop.sequence.ExecutableSequence.executeStatement(ExecutableSequence.java:419)
-	at randoop.sequence.ExecutableSequence.execute(ExecutableSequence.java:311)
-	at randoop.sequence.ExecutableSequence.execute(ExecutableSequence.java:240)
-	at randoop.generation.ForwardGenerator.step(ForwardGenerator.java:236)
-	at randoop.generation.AbstractGenerator.createAndClassifySequences(AbstractGenerator.java:299)
-	at randoop.main.GenTests.handle(GenTests.java:570)
-	at randoop.main.Main.nonStaticMain(Main.java:69)
-	at randoop.main.Main.main(Main.java:31)
-Caused by: net.sourceforge.plantuml.brotli.BrotliRuntimeException: Unused space
-	at net.sourceforge.plantuml.brotli.Decode.readHuffmanCodeLengths(Decode.java:329)
-	at net.sourceforge.plantuml.brotli.Decode.readHuffmanCode(Decode.java:408)
-	at net.sourceforge.plantuml.brotli.Decode.decodeHuffmanTreeGroup(Decode.java:683)
-	at net.sourceforge.plantuml.brotli.Decode.readMetablockHuffmanCodesAndContextMaps(Decode.java:617)
-	at net.sourceforge.plantuml.brotli.Decode.decompress(Decode.java:716)
-	at net.sourceforge.plantuml.brotli.BrotliInputStream.read(BrotliInputStream.java:146)
-	... 24 more
+Progress update: steps=2000, test inputs generated=1027, failing inputs=3      (2026-11-21T19:40:56.294674156Z     42,6M used)(creation point not captured; rerun with -DPLANTUML_REAL_DEBUG=true to capture it)
+(creation point not captured; rerun with -DPLANTUML_REAL_DEBUG=true to capture it)
+(creation point not captured; rerun with -DPLANTUML_REAL_DEBUG=true to capture it)
+(creation point not captured; rerun with -DPLANTUML_REAL_DEBUG=true to capture it)
+(creation point not captured; rerun with -DPLANTUML_REAL_DEBUG=true to capture it)
+(creation point not captured; rerun with -DPLANTUML_REAL_DEBUG=true to capture it)
 (creation point not captured; rerun with -DPLANTUML_REAL_DEBUG=true to capture it)
 
-Progress update: steps=2000, test inputs generated=1134, failing inputs=9      (2026-11-08T01:56:33.445754213Z     30,3M used)(creation point not captured; rerun with -DPLANTUML_REAL_DEBUG=true to capture it)
-java.io.IOException: Brotli stream decoding failed
-	at net.sourceforge.plantuml.brotli.BrotliInputStream.read(BrotliInputStream.java:152)
-	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:345)
-	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
-	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
-	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:95)
-	at net.sourceforge.plantuml.FileUtils.copyInternal(FileUtils.java:84)
-	at net.sourceforge.plantuml.FileUtils.copyToStream(FileUtils.java:178)
-	at net.sourceforge.plantuml.code.CompressionBrotli.decompress(CompressionBrotli.java:56)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at randoop.util.MethodReflectionCode.runReflectionCodeRaw(MethodReflectionCode.java:55)
-	at randoop.util.ReflectionCode.runReflectionCode(ReflectionCode.java:64)
-	at randoop.util.ReflectionExecutor.executeReflectionCodeUnThreaded(ReflectionExecutor.java:205)
-	at randoop.util.ReflectionExecutor.executeReflectionCode(ReflectionExecutor.java:136)
-	at randoop.operation.MethodCall.execute(MethodCall.java:186)
-	at randoop.operation.TypedOperation.execute(TypedOperation.java:406)
-	at randoop.sequence.Statement.execute(Statement.java:164)
-	at randoop.sequence.ExecutableSequence.executeStatement(ExecutableSequence.java:419)
-	at randoop.sequence.ExecutableSequence.execute(ExecutableSequence.java:311)
-	at randoop.sequence.ExecutableSequence.execute(ExecutableSequence.java:240)
-	at randoop.generation.ForwardGenerator.step(ForwardGenerator.java:236)
-	at randoop.generation.AbstractGenerator.createAndClassifySequences(AbstractGenerator.java:299)
-	at randoop.main.GenTests.handle(GenTests.java:570)
-	at randoop.main.Main.nonStaticMain(Main.java:69)
-	at randoop.main.Main.main(Main.java:31)
-Caused by: net.sourceforge.plantuml.brotli.BrotliRuntimeException: Exuberant nibble
-	at net.sourceforge.plantuml.brotli.Decode.decodeMetaBlockLength(Decode.java:206)
-	at net.sourceforge.plantuml.brotli.Decode.readNextMetablockHeader(Decode.java:544)
-	at net.sourceforge.plantuml.brotli.Decode.decompress(Decode.java:709)
-	at net.sourceforge.plantuml.brotli.BrotliInputStream.read(BrotliInputStream.java:146)
-	... 24 more
+Progress update: steps=2929, test inputs generated=1629, failing inputs=6      (2026-11-21T19:41:06.986627245Z     118M used)
+Normal method executions: 962300
+Exceptional method executions: 510
 
-Progress update: steps=2709, test inputs generated=1573, failing inputs=10      (2026-11-08T01:56:39.453130001Z     129M used)
-Normal method executions: 827275
-Exceptional method executions: 517
-
-Average method execution time (normal termination):      0,000351
-Average method execution time (exceptional termination): 0,217
-Approximate memory usage 129M
-Explorer = ForwardGenerator(steps: 2709, null steps: 1136, num_sequences_generated: 1573;
-    allSequences: 1573, regresson seqs: 1490, error seqs: 10=10=10, invalid seqs: 0, subsumed_sequences: 0, num_failed_output_test: 73;
-    sideEffectFreeMethods: 1113, runtimePrimitivesSeen: 95)
+Average method execution time (normal termination):      0,000506
+Average method execution time (exceptional termination): 0,249
+Approximate memory usage 118M
+Explorer = ForwardGenerator(steps: 2929, null steps: 1300, num_sequences_generated: 1629;
+    allSequences: 1629, regresson seqs: 1494, error seqs: 6=6=6, invalid seqs: 0, subsumed_sequences: 0, num_failed_output_test: 129;
+    sideEffectFreeMethods: 1113, runtimePrimitivesSeen: 112)
 
 Error-revealing test output:
-Error-revealing test count: 10
+Error-revealing test count: 6
 Writing error-revealing JUnit tests...
 Created file /home/augusto/plantuml/src/test/java/net/sourceforge/plantuml/randoop/ErrorTest0.java
 Created file /home/augusto/plantuml/src/test/java/net/sourceforge/plantuml/randoop/ErrorTest.java
 Wrote error-revealing JUnit tests.
 
-About to look for failing assertions in 927 regression sequences.
+About to look for failing assertions in 905 regression sequences.
 
 Regression test output:
-Regression test count: 927
+Regression test count: 905
 Writing regression JUnit tests...
 JUnit version 4.13.2
-...................................................................................................................................E............................................................................................................................E.....................................................................................................................................................................................................................................................
-Time: 0,264
-There were 2 failures:
-1) test131(net.sourceforge.plantuml.randoop.RegressionTest0)
-org.junit.ComparisonFailure: 'fast!' != 'will!' expected:<[fast]!> but was:<[will]!>
-	at org.junit.Assert.assertEquals(Assert.java:117)
-	at net.sourceforge.plantuml.randoop.RegressionTest0.test131(RegressionTest0.java:1869)
-2) test255(net.sourceforge.plantuml.randoop.RegressionTest0)
-org.junit.ComparisonFailure: '>孮㌞䩍潴焣7瓷[˔䦱㐡N⡕㺎A谄猠襪<餒货4)5䛸㴟\\矷龿䦱帚Ab贲<z' != '孮㌞䩍潴焣瓷˔䦱㐡⡕㺎谄猠襪餒货䛸㴟\\矷龿䦱帚贲<z' expected:<[>孮㌞䩍潴焣7瓷[˔䦱㐡N⡕㺎A谄猠襪<餒货4)5䛸㴟\\矷龿䦱帚Ab]贲<z> but was:<[孮㌞䩍潴焣瓷˔䦱㐡⡕㺎谄猠襪餒货䛸㴟\\矷龿䦱帚]贲<z>
-	at org.junit.Assert.assertEquals(Assert.java:117)
-	at net.sourceforge.plantuml.randoop.RegressionTest0.test255(RegressionTest0.java:5191)
-
-FAILURES!!!
-Tests run: 500,  Failures: 2
-Created file /home/augusto/plantuml/src/test/java/net/sourceforge/plantuml/randoop/RegressionTest0.java
-JUnit version 4.13.2
-.....................................E.....................................................................................................................................................................E............................................................................................................................E.....................................................................................................
-Time: 0,254
-There were 3 failures:
-1) test537(net.sourceforge.plantuml.randoop.RegressionTest1)
-java.lang.AssertionError
-	at net.sourceforge.plantuml.real.RealMiddle2.<init>(RealMiddle2.java:48)
-	at net.sourceforge.plantuml.real.RealUtils.middle(RealUtils.java:62)
-	at net.sourceforge.plantuml.randoop.RegressionTest1.test537(RegressionTest1.java:1142)
-2) test702(net.sourceforge.plantuml.randoop.RegressionTest1)
+.............................................................................E.....................................................................................................................................................................E...............................................................................................................................................E.......................................................................E......................E......................
+Time: 0,393
+There were 5 failures:
+1) test077(net.sourceforge.plantuml.randoop.RegressionTest0)
 java.lang.AssertionError
 	at net.sourceforge.plantuml.code.AsciiEncoderBase64.encode6bit(AsciiEncoderBase64.java:106)
-	at net.sourceforge.plantuml.randoop.RegressionTest1.test702(RegressionTest1.java:5898)
-3) test826(net.sourceforge.plantuml.randoop.RegressionTest1)
-org.junit.ComparisonFailure: '5a2u44ye5KmN5r20GueEo+eTtxDLlOSmseOQoeKhleO6juiwhOeMoOilqumkkui0p+SbuOO0n1waXOeft+m+v+SmseW4mui0sjx6' != 'PuWtruOMnuSpjea9tBrnhKM355O3EFvLlOSmseOQoU7ioZXjuo5B6LCE54yg6KWqPOmkkui0pzQpNeSbuOO0n1waXOeft+m+v+SmseW4mkFi6LSyPHo=' expected:<[5a2u44ye5KmN5r20GueEo+eTtxDLlOSmseOQoeKhleO6juiwhOeMoOilqumkkui0p+SbuOO0n1waXOeft+m+v+SmseW4mui0sjx6]> but was:<[PuWtruOMnuSpjea9tBrnhKM355O3EFvLlOSmseOQoU7ioZXjuo5B6LCE54yg6KWqPOmkkui0pzQpNeSbuOO0n1waXOeft+m+v+SmseW4mkFi6LSyPHo=]>
+	at net.sourceforge.plantuml.randoop.RegressionTest0.test077(RegressionTest0.java:1078)
+2) test242(net.sourceforge.plantuml.randoop.RegressionTest0)
+org.junit.ComparisonFailure: 'd黿' != '黿' expected:<[d]黿> but was:<[]黿>
 	at org.junit.Assert.assertEquals(Assert.java:117)
-	at net.sourceforge.plantuml.randoop.RegressionTest1.test826(RegressionTest1.java:9943)
+	at net.sourceforge.plantuml.randoop.RegressionTest0.test242(RegressionTest0.java:4668)
+3) test385(net.sourceforge.plantuml.randoop.RegressionTest0)
+arrays first differed at element [0]; expected:<r> but was:<f>
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:78)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:28)
+	at org.junit.Assert.internalArrayEquals(Assert.java:534)
+	at org.junit.Assert.assertArrayEquals(Assert.java:368)
+	at org.junit.Assert.assertArrayEquals(Assert.java:379)
+	at net.sourceforge.plantuml.randoop.RegressionTest0.test385(RegressionTest0.java:8366)
+	... 30 trimmed
+Caused by: java.lang.AssertionError: expected:<r> but was:<f>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at org.junit.internal.ExactComparisonCriteria.assertElementsEqual(ExactComparisonCriteria.java:8)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:76)
+	... 36 more
+4) test456(net.sourceforge.plantuml.randoop.RegressionTest0)
+org.junit.ComparisonFailure: 'd黿' != '黿' expected:<[d]黿> but was:<[]黿>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest0.test456(RegressionTest0.java:10324)
+5) test478(net.sourceforge.plantuml.randoop.RegressionTest0)
+java.lang.AssertionError
+	at net.sourceforge.plantuml.code.AsciiEncoderBase64.encode6bit(AsciiEncoderBase64.java:106)
+	at net.sourceforge.plantuml.randoop.RegressionTest0.test478(RegressionTest0.java:10948)
 
 FAILURES!!!
-Tests run: 427,  Failures: 3
+Tests run: 500,  Failures: 5
 JUnit version 4.13.2
-.....................................E.....................................................................................................................................................................E.................................................................................................................................................................................................................................
-Time: 0,253
-There were 2 failures:
-1) test537(net.sourceforge.plantuml.randoop.RegressionTest1)
-java.lang.AssertionError
-	at org.junit.Assert.fail(Assert.java:87)
-	at org.junit.Assert.assertTrue(Assert.java:42)
-	at org.junit.Assert.assertNotNull(Assert.java:713)
-	at org.junit.Assert.assertNotNull(Assert.java:723)
-	at net.sourceforge.plantuml.randoop.RegressionTest1.test537(RegressionTest1.java:1150)
-2) test702(net.sourceforge.plantuml.randoop.RegressionTest1)
+.............................................................................E...........................................................................................................................................................................................................................................................................................................................................................................................E......................E......................
+Time: 0,358
+There were 3 failures:
+1) test077(net.sourceforge.plantuml.randoop.RegressionTest0)
 java.lang.AssertionError: ' ' != '@'
 	at org.junit.Assert.fail(Assert.java:89)
 	at org.junit.Assert.assertTrue(Assert.java:42)
-	at net.sourceforge.plantuml.randoop.RegressionTest1.test702(RegressionTest1.java:5899)
+	at net.sourceforge.plantuml.randoop.RegressionTest0.test077(RegressionTest0.java:1079)
+2) test456(net.sourceforge.plantuml.randoop.RegressionTest0)
+org.junit.ComparisonFailure: 'd黿' != '黿' expected:<[d]黿> but was:<[]黿>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest0.test456(RegressionTest0.java:10325)
+3) test478(net.sourceforge.plantuml.randoop.RegressionTest0)
+java.lang.AssertionError: ' ' != '?'
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at net.sourceforge.plantuml.randoop.RegressionTest0.test478(RegressionTest0.java:10949)
 
 FAILURES!!!
-Tests run: 427,  Failures: 2
+Tests run: 500,  Failures: 3
+JUnit version 4.13.2
+........................................................................................................................................................................................................................................................................................................................................................................................................................................................................E............................................
+Time: 0,321
+There was 1 failure:
+1) test456(net.sourceforge.plantuml.randoop.RegressionTest0)
+org.junit.ComparisonFailure: 'd黿' != '黿' expected:<[d]黿> but was:<[]黿>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest0.test456(RegressionTest0.java:10326)
+
+FAILURES!!!
+Tests run: 500,  Failures: 1
+Created file /home/augusto/plantuml/src/test/java/net/sourceforge/plantuml/randoop/RegressionTest0.java
+JUnit version 4.13.2
+........................E.....E.....E................................................................................................................................................................................E.........................................................E.........E...............................................................................E.E..E........E.......................................
+Time: 0,388
+There were 10 failures:
+1) test524(net.sourceforge.plantuml.randoop.RegressionTest1)
+org.junit.ComparisonFailure: 'd黿' != '黿' expected:<[d]黿> but was:<[]黿>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test524(RegressionTest1.java:482)
+2) test529(net.sourceforge.plantuml.randoop.RegressionTest1)
+org.junit.ComparisonFailure: 'cM9-Oe2LiPpLXfKxCz5vUG00' != 'bhaQ4VS7PZFbhuboLOj_Om00' expected:<[cM9-Oe2LiPpLXfKxCz5vUG]00> but was:<[bhaQ4VS7PZFbhuboLOj_Om]00>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test529(RegressionTest1.java:763)
+3) test534(net.sourceforge.plantuml.randoop.RegressionTest1)
+arrays first differed at element [0]; expected:<r> but was:<f>
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:78)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:28)
+	at org.junit.Assert.internalArrayEquals(Assert.java:534)
+	at org.junit.Assert.assertArrayEquals(Assert.java:368)
+	at org.junit.Assert.assertArrayEquals(Assert.java:379)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test534(RegressionTest1.java:832)
+	... 30 trimmed
+Caused by: java.lang.AssertionError: expected:<r> but was:<f>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at org.junit.internal.ExactComparisonCriteria.assertElementsEqual(ExactComparisonCriteria.java:8)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:76)
+	... 36 more
+4) test710(net.sourceforge.plantuml.randoop.RegressionTest1)
+java.lang.AssertionError
+	at net.sourceforge.plantuml.tim.builtin.GetAllStdlib.executeReturnFunction(GetAllStdlib.java:107)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test710(RegressionTest1.java:5933)
+5) test767(net.sourceforge.plantuml.randoop.RegressionTest1)
+arrays first differed at element [0]; expected:<r> but was:<f>
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:78)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:28)
+	at org.junit.Assert.internalArrayEquals(Assert.java:534)
+	at org.junit.Assert.assertArrayEquals(Assert.java:368)
+	at org.junit.Assert.assertArrayEquals(Assert.java:379)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test767(RegressionTest1.java:7449)
+	... 30 trimmed
+Caused by: java.lang.AssertionError: expected:<r> but was:<f>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at org.junit.internal.ExactComparisonCriteria.assertElementsEqual(ExactComparisonCriteria.java:8)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:76)
+	... 36 more
+6) test776(net.sourceforge.plantuml.randoop.RegressionTest1)
+org.junit.ComparisonFailure: 'work==
+' != 'much==
+' expected:<[work]==
+> but was:<[much]==
+>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test776(RegressionTest1.java:7597)
+7) test855(net.sourceforge.plantuml.randoop.RegressionTest1)
+arrays first differed at element [0]; expected:<r> but was:<f>
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:78)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:28)
+	at org.junit.Assert.internalArrayEquals(Assert.java:534)
+	at org.junit.Assert.assertArrayEquals(Assert.java:368)
+	at org.junit.Assert.assertArrayEquals(Assert.java:379)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test855(RegressionTest1.java:10787)
+	... 30 trimmed
+Caused by: java.lang.AssertionError: expected:<r> but was:<f>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at org.junit.internal.ExactComparisonCriteria.assertElementsEqual(ExactComparisonCriteria.java:8)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:76)
+	... 36 more
+8) test856(net.sourceforge.plantuml.randoop.RegressionTest1)
+org.junit.ComparisonFailure: '~黿' != '黿' expected:<[~]黿> but was:<[]黿>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test856(RegressionTest1.java:10798)
+9) test858(net.sourceforge.plantuml.randoop.RegressionTest1)
+arrays first differed at element [0]; expected:<r> but was:<f>
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:78)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:28)
+	at org.junit.Assert.internalArrayEquals(Assert.java:534)
+	at org.junit.Assert.assertArrayEquals(Assert.java:368)
+	at org.junit.Assert.assertArrayEquals(Assert.java:379)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test858(RegressionTest1.java:10860)
+	... 30 trimmed
+Caused by: java.lang.AssertionError: expected:<r> but was:<f>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at org.junit.internal.ExactComparisonCriteria.assertElementsEqual(ExactComparisonCriteria.java:8)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:76)
+	... 36 more
+10) test866(net.sourceforge.plantuml.randoop.RegressionTest1)
+org.junit.ComparisonFailure: 'd黿' != '黿' expected:<[d]黿> but was:<[]黿>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test866(RegressionTest1.java:11177)
+
+FAILURES!!!
+Tests run: 405,  Failures: 10
+JUnit version 4.13.2
+..................................................................................................................................................................................................................E.........................................................E........................................................................................E...E...............................................
+Time: 0,325
+There were 4 failures:
+1) test710(net.sourceforge.plantuml.randoop.RegressionTest1)
+java.lang.AssertionError: Expected exception of type net.sourceforge.plantuml.tim.EaterException; message: Error on get_all_stdlib: Too many arguments
+	at org.junit.Assert.fail(Assert.java:89)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test710(RegressionTest1.java:5934)
+2) test767(net.sourceforge.plantuml.randoop.RegressionTest1)
+org.junit.ComparisonFailure: '369ca855cbc95959e4bad5bb0139b416f2628d9347974c7f0f991132173c403d748b64596d2163e85f98aeac4ec34bb0ac0691231b469b2941487027ba488b0a' != '7aa78884d121601dfbd289d6c74fc19e3adf57bc19d01daef113f4700fa5bdb277246ed89361f66b56e4c1d83f811ea07d09145b21a34649a471eeeda9d92375' expected:<[369ca855cbc95959e4bad5bb0139b416f2628d9347974c7f0f991132173c403d748b64596d2163e85f98aeac4ec34bb0ac0691231b469b2941487027ba488b0a]> but was:<[7aa78884d121601dfbd289d6c74fc19e3adf57bc19d01daef113f4700fa5bdb277246ed89361f66b56e4c1d83f811ea07d09145b21a34649a471eeeda9d92375]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test767(RegressionTest1.java:7450)
+3) test855(net.sourceforge.plantuml.randoop.RegressionTest1)
+org.junit.ComparisonFailure: '369ca855cbc95959e4bad5bb0139b416f2628d9347974c7f0f991132173c403d748b64596d2163e85f98aeac4ec34bb0ac0691231b469b2941487027ba488b0a' != '7aa78884d121601dfbd289d6c74fc19e3adf57bc19d01daef113f4700fa5bdb277246ed89361f66b56e4c1d83f811ea07d09145b21a34649a471eeeda9d92375' expected:<[369ca855cbc95959e4bad5bb0139b416f2628d9347974c7f0f991132173c403d748b64596d2163e85f98aeac4ec34bb0ac0691231b469b2941487027ba488b0a]> but was:<[7aa78884d121601dfbd289d6c74fc19e3adf57bc19d01daef113f4700fa5bdb277246ed89361f66b56e4c1d83f811ea07d09145b21a34649a471eeeda9d92375]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test855(RegressionTest1.java:10788)
+4) test858(net.sourceforge.plantuml.randoop.RegressionTest1)
+org.junit.ComparisonFailure: 'NpyoVcvJWVnkutW7ATm0FvJijZNHl0x_D5kRMhc8QD10i2RZbSFj6F-YrqxOw0uwrAaRIxtGmylBSHAnukiLCgAA' != 'eqeIhNEhYB370onWx0_BnjrfV7wZ0B2u8RP0cA-lvbJ3JG7Yk2H2a1bkwdg_gR6gfQkUWyGjRkmkce7tqdkjdQAA' expected:<[NpyoVcvJWVnkutW7ATm0FvJijZNHl0x_D5kRMhc8QD10i2RZbSFj6F-YrqxOw0uwrAaRIxtGmylBSHAnukiLCg]AA> but was:<[eqeIhNEhYB370onWx0_BnjrfV7wZ0B2u8RP0cA-lvbJ3JG7Yk2H2a1bkwdg_gR6gfQkUWyGjRkmkce7tqdkjdQ]AA>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at net.sourceforge.plantuml.randoop.RegressionTest1.test858(RegressionTest1.java:10861)
+
+FAILURES!!!
+Tests run: 405,  Failures: 4
 Created file /home/augusto/plantuml/src/test/java/net/sourceforge/plantuml/randoop/RegressionTest1.java
 Created file /home/augusto/plantuml/src/test/java/net/sourceforge/plantuml/randoop/RegressionTest.java
 Wrote regression JUnit tests.
@@ -284,16 +269,16 @@ Flaky tests were generated. This means that your program contains
 methods that are nondeterministic or depend on non-local state.
 The following methods, in decreasing order of likelihood,
 are the most likely to be the problem.
+  Possibly flaky:  net.sourceforge.plantuml.utils.SignatureUtils.getSHA512raw(java.lang.String)
   Possibly flaky:  net.sourceforge.plantuml.utils.Obfuscate.obfuscate(java.lang.String)
+  Possibly flaky:  net.sourceforge.plantuml.utils.CharHidder.addTileAtBegin(java.lang.String)
+  Possibly flaky:  net.sourceforge.plantuml.utils.Base64Coder.decode(char[])
+  Possibly flaky:  net.sourceforge.plantuml.tim.builtin.GetAllStdlib.executeReturnFunction(net.sourceforge.plantuml.tim.TContext,net.sourceforge.plantuml.tim.TMemory,net.sourceforge.plantuml.text.StringLocated,java.util.List<net.sourceforge.plantuml.tim.expression.TValue>,java.util.Map<java.lang.String,net.sourceforge.plantuml.tim.expression.TValue>)
   Possibly flaky:  net.sourceforge.plantuml.code.Upf9Decoder.decodeString(byte[],int)
-  Possibly flaky:  net.sourceforge.plantuml.utils.Obfuscate.addException(java.lang.String)
-  Possibly flaky:  net.sourceforge.plantuml.utils.Base64Coder.encodeString(java.lang.String)
-  Possibly flaky:  net.sourceforge.plantuml.real.Real.printCreationStackTrace()
-  Possibly flaky:  net.sourceforge.plantuml.real.Real.getCurrentValue()
-  Possibly flaky:  net.sourceforge.plantuml.code.AsciiEncoderBase64.encode6bit(byte)
-  Possibly flaky:  net.sourceforge.plantuml.real.RealUtils.middle(net.sourceforge.plantuml.real.Real,net.sourceforge.plantuml.real.Real)
-  Possibly flaky:  net.sourceforge.plantuml.real.Real.addFixed(double)
-  Possibly flaky:  net.sourceforge.plantuml.real.RealUtils.max(java.util.Collection<net.sourceforge.plantuml.real.Real>)
+  Possibly flaky:  net.sourceforge.plantuml.code.URLEncoder.encode(byte[])
+  Possibly flaky:  net.sourceforge.plantuml.code.ByteArray.toUPF9String()
+  Possibly flaky:  net.sourceforge.plantuml.code.ByteArray.length()
+  Possibly flaky:  net.sourceforge.plantuml.code.ByteArray.getByteAt(int)
 To prevent the generation of flaky tests, see section 'Randoop generated flaky tests'
  at https://randoop.github.io/randoop/manual/#flaky-tests .
 
@@ -301,6 +286,6 @@ Done looking for flaky methods.
 
 Invalid tests generated: 0
 
-Uncompilable sequences generated (count: 15).
+Uncompilable sequences generated (count: 55).
 Please report uncompilable sequences at https://github.com/randoop/randoop/issues ,
 providing the information requested at https://randoop.github.io/randoop/manual/index.html#bug-reporting .

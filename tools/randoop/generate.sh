@@ -10,6 +10,8 @@ java -Xmx2g -classpath "$RANDOOP_JAR:build/classes/java/main:build/resources/mai
   --junit-package-name=net.sourceforge.plantuml.randoop \
   --junit-output-dir=src/test/java \
   --omit-field=net.sourceforge.plantuml.TitledDiagram.FORCE_SMETANA \
+  --omit-field=net.sourceforge.plantuml.json.WriterConfig.MINIMAL \
+  --omit-field=net.sourceforge.plantuml.json.WriterConfig.PRETTY_PRINT \
   --omit-classes=net.sourceforge.plantuml.code.SpiralOnRectangle \
   2>&1 | tee tools/randoop/generation.log
 # Os testes de erro falham de proposito (reproduzem a excecao encontrada): ficam fora da pasta de testes
