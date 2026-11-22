@@ -20,6 +20,7 @@ plugins {
 	signing
 	eclipse
 	jacoco
+    id("info.solidsoft.pitest") version "1.19.0"
 	alias(libs.plugins.gorylenko.gradle.git.properties)
 //	alias(libs.plugins.adarshr.test.logger)
 	alias(libs.plugins.teavm)
@@ -1145,4 +1146,14 @@ if (fastBuild) {
     tasks.named("check") {
         enabled = false
     }
+}
+
+pitest {
+    junit5PluginVersion.set("1.2.3")
+    targetClasses.set(setOf("net.sourceforge.plantuml.utils.*", "net.sourceforge.plantuml.tim.*", "net.sourceforge.plantuml.code.*", "net.sourceforge.plantuml.ebnf.*", "net.sourceforge.plantuml.json.*", "net.sourceforge.plantuml.real.*"))
+    targetTests.set(setOf("net.sourceforge.plantuml.randoop.*"))
+    threads.set(2)
+    jvmArgs.set(listOf("-Xmx1g"))
+    outputFormats.set(setOf("HTML", "XML"))
+    timestampedReports.set(false)
 }
